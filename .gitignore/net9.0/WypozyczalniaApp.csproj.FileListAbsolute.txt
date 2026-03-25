@@ -1,0 +1,14 @@
+C:\Users\Wojtek\WypozyczalniaApp\bin\Debug\net9.0\WypozyczalniaApp.exe
+C:\Users\Wojtek\WypozyczalniaApp\bin\Debug\net9.0\WypozyczalniaApp.deps.json
+C:\Users\Wojtek\WypozyczalniaApp\bin\Debug\net9.0\WypozyczalniaApp.runtimeconfig.json
+C:\Users\Wojtek\WypozyczalniaApp\bin\Debug\net9.0\WypozyczalniaApp.dll
+C:\Users\Wojtek\WypozyczalniaApp\bin\Debug\net9.0\WypozyczalniaApp.pdb
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.AssemblyInfoInputs.cache
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.AssemblyInfo.cs
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.csproj.CoreCompileInputs.cache
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.dll
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\refint\WypozyczalniaApp.dll
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.pdb
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\WypozyczalniaApp.genruntimeconfig.cache
+C:\Users\Wojtek\WypozyczalniaApp\obj\Debug\net9.0\ref\WypozyczalniaApp.dll
